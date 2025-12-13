@@ -19,5 +19,19 @@ class DatabaseSeeder extends Seeder
             'name' => 'Test User',
             'email' => 'test@example.com',
         ]);
+
+            $this->call([
+            UsersTableSeeder::class,
+            ArtistsTableSeeder::class,
+            AlbumsTableSeeder::class,
+            TracksTableSeeder::class,
+            PlaylistsTableSeeder::class,
+            PlaylistTracksTableSeeder::class,
+            FavoritesTableSeeder::class,
+            ListeningHistoryTableSeeder::class,
+        ]);
     }
+
+
+
 }
